@@ -1,1 +1,1 @@
-[[/promo/images/*your image name here*]]
+[[/promo/images/build_stats_logo1.png]]
