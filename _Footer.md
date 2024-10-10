@@ -1,0 +1,1 @@
+[[/promo/images/*your image name here*]]
