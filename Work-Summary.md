@@ -1,6 +1,8 @@
 Nolan:
 * Participated in triweekly group meetings
-* Contacted target market and performed interviews
+* Contacted target market and performed multiple interviews
+* Participated in the creation of value proposition map
+* Collected and organized research for app 
 
 
 Jackson:
