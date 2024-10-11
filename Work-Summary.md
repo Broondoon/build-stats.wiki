@@ -8,7 +8,10 @@ Nolan:
 Jackson:
 * Participated in triweekly group meetings
 * Did design work on logos and presentation
-
+* Created BuildStats webpage
+* Created Target Market Profile
+* Contributed to UI mockups, competitive value map, value proposition canvas
+*Researched Competitors
 
 Brendan:
 * Participated in triweekly group meetings
