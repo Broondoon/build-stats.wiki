@@ -1,9 +1,9 @@
 Nolan:
 * Participated in triweekly group meetings
 * Contacted target market and performed multiple interviews
-* Participated in the creation of value proposition map
-* Collected and organized research for app 
-
+* Created mid-fi prototype
+* Participated in the creation of value proposition map and competitive value map
+* Collected and organized research for app
 
 Jackson:
 * Participated in triweekly group meetings
@@ -11,17 +11,21 @@ Jackson:
 * Created BuildStats webpage
 * Created Target Market Profile
 * Contributed to UI mockups, competitive value map, value proposition canvas
-*Researched Competitors
+* Researched Competitors
 
 Brendan:
 * Participated in triweekly group meetings
-* Contacted target market and performed interviews
+* Contacted target market and performed an interview
+* Implemented Frontend UI and logic
+* Debugging
+* Aided in creating the competitive value map
+* Assisted in creating and performing the Live Test
 
 Kyle:
 * Participated in triweekly group meetings
 * Assisted with the UI mockups.
 * Researched React framework options and implementations
 * Implemented Backend Storage and Caching Setup for Software
-* Assisted in creating and performing the Live Test.
+* Assisted in creating and performing the Live Test
 * Debugging
-* Feature implementation and research on what languages and tools to use.
+* Feature implementation and research on what languages and tools to use
