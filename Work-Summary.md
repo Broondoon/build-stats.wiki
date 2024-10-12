@@ -19,6 +19,9 @@ Brendan:
 
 Kyle:
 * Participated in triweekly group meetings
+* Assisted with the UI mockups.
 * Researched React framework options and implementations
 * Implemented Backend Storage and Caching Setup for Software
-* Assisted in creating Live Test
+* Assisted in creating and performing the Live Test.
+* Debugging
+* Feature implementation and research on what languages and tools to use.
