@@ -6,3 +6,4 @@ This is an additional place for our documentation. Docs will be primarily create
 
 [Business Evaluation criteria and business data .pdf](https://github.com/user-attachments/files/17335011/Business.Evaluation.criteria.and.business.data.pdf)
 
+<img src="https://github.com/Broondoon/build-stats/blob/development/promo/images/build_stats_logo1.png" width=50% height=50%>
