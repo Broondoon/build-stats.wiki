@@ -1,1 +1,0 @@
-[[/promo/images/build_stats_logo1.png]]
