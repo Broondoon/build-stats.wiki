@@ -1,1 +1,1 @@
-todo
+![](https://github.com/Broondoon/build-stats/blob/development/deliverables/value_prop_canvas.png)
