@@ -4,7 +4,7 @@ Over the last three weeks working on Build Stats with my group members has gone 
 
 Jackson Awalt:
 
-My biggest take away from collaborating with Kyle and Brendan two software engineering students was how differently they prioritize things. They prioritized working on the features and and the specifics of the project, while Nolan and I considered things on a larger scale and the future of the project. This was a really nice, as I feel we balanced each other well. I really appreciated everyone’s commitment to daily communication, and communicating daily throughout the day. It has led to success for our team.
+My biggest take away from collaborating with Kyle and Brendan two software engineering students was how differently they prioritize things. They prioritized working on the features and and the specifics of the project, while Nolan and I considered things on a larger scale and the future of the project. This was a really nice, as I feel we balanced each other well. I really appreciated everyone’s commitment to daily communication, communicating throughout the day has led to success for our team.
 
 Brendan Wadey:
 
