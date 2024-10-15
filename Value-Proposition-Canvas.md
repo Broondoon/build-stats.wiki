@@ -1,1 +1,1 @@
-![](https://github.com/Broondoon/build-stats/blob/development/deliverables/value_prop_canvas.png)
+![](https://github.com/Broondoon/build-stats/blob/development/deliverables/value_prop_canvas_2.png)
