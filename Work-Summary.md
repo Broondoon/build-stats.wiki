@@ -4,6 +4,12 @@ Nolan:
 * Created mid-fi prototype
 * Participated in the creation of value proposition map and competitive value map
 * Collected and organized research for app
+- Milestone 2
+* Conducted customer outreach and customer interviews 
+* Worked on business model canvas 
+* Worked on branding and UI design 
+* Did design work on new logo and presentation 
+* Research marketing initiatives 
 
 Jackson:
 * Participated in triweekly group meetings
