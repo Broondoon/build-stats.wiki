@@ -1,3 +1,5 @@
+# Milestone 1 Customer Discovery
+
 Four interviews have been completed 
 
 1. The first interview was with a project manager at Thermo design Insulation. I went through the initial concepts with him. His first suggestion is to make categories for the list to make it easier to organise. He also clarified we should target subcontractors. He also assumed that multiple can look at one list to increase the level of collaboration between project managers. He also asked for the ability to attach pdf files for foreman to look through 
@@ -19,3 +21,6 @@ Four interviews have been completed
 
 4. Fourth interview was with Cathy at DryCo systems. In this interview I walked her through the initial concepts of the app and what we are trying to achieve. She offered many insights that are helpful for our app. She suggested that we should add a weather component that auto populates on the checklist. She also suggested we add a section for change orders which is a subsection on the checklist. Think of it as a new category called change order but in the category change orders they would be able to create new categories like materials, equipment, labour in the change orders category. This would allow them to track the new materials and labour from the change order. She also suggested that we keep comments at the bottom and in each category. Additionally she said we should have more information about the job on the home page. Lastly she suggested a photo option where a foreman could connect photos to a category and they could make comments on the photo and then save it to the category for the day. I also asked about the competitive landscape. She said she does use procore and field wire but not in a way that would compete with our app.  
  
+# Milestone 2 Customer Discovery
+
+todo
