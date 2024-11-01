@@ -1,1 +1,1 @@
-todo
+![](https://github.com/Broondoon/build-stats/blob/development/deliverables/Draft%20Business%20Model%20Canvas.jpg)
