@@ -6,7 +6,7 @@ Over the last three weeks working on Build Stats with my group members has gone 
 
 **M2**
 
-todo
+Overall I think we are making some good progress on the MVP but we had some issues of communication that lead us to have some delays on the project. From the communication break down we learnt that we need to more transparent with each other so we all know what's going on with the project at all times. Move forward from this milestone I will try to more clear about what I am doing on the business side with the Kyle and Brendan so they know what is happening and so they know what they should work towards. 
 
 # Jackson Awalt:
 
