@@ -29,3 +29,8 @@ Kyle:
 * Assisted in creating and performing the Live Test
 * Debugging
 * Feature implementation and research on what languages and tools to use
+- Milestone 2
+* Rebuilt Caches
+* Implemented Backend and Server Functionality
+* Assisted Integrating Backend and Front End.
+* Milestone 2 MVP Presentation.
