@@ -16,7 +16,7 @@ My biggest take away from collaborating with Kyle and Brendan two software engin
 
 **M2**
 
-todo
+Things have progressed well, there was some miscommunication between the software and business people that led to some delays in the project. I learned that if we have questions on what they are doing we need to ask, and ensure we are more in the know with what they are doing as this uncertainty delayed the customer discovery process and created a time crunch that could have been prevented if I asked more questions. I will make an effort going forward to ensure I fully understand they the software team is working on as well as what their expectations are of the business side.
 
 # Brendan Wadey:
 
