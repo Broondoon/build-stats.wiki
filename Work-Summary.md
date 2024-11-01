@@ -8,10 +8,17 @@ Nolan:
 Jackson:
 * Participated in triweekly group meetings
 * Did design work on logos and presentation
-* Created BuildStats webpage
+* Created SiteReady webpage
 * Created Target Market Profile
 * Contributed to UI mockups, competitive value map, value proposition canvas
 * Researched Competitors
+- Milestone 2
+* Conducted customer outreach
+* Worked on Business Model Canvas
+* Further customer research
+* Researched marketing initiatives and pricing structures
+* Updated and further developed website
+* Did design work on new logo and presentation
 
 Brendan:
 * Participated in triweekly group meetings
