@@ -22,6 +22,12 @@ My biggest take away from collaborating with Kyle and Brendan two software engin
 
 Things have progressed well, there was some miscommunication between the software and business people that led to some delays in the project. I learned that if we have questions on what they are doing we need to ask, and ensure we are more in the know with what they are doing as this uncertainty delayed the customer discovery process and created a time crunch that could have been prevented if I asked more questions. I will make an effort going forward to ensure I fully understand they the software team is working on as well as what their expectations are of the business side.
 
+**M3**
+
+Things have progressed well, we have done a really job of communicating better and having more structure. Brendan has done a fantastic job of leading that. I learned that people in the construction industry really dont want to talk to students and just give out their time in general to just give feedback, especially for smaller companies which is our target market. Things have been a bit of a time crunch due to everything wrapping up this past week in other classes also, but everything got done and worked out.
+
+**M3**
+
 # Brendan Wadey:
 
 **M1**
