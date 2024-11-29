@@ -27,7 +27,11 @@ The following are the key results from each demo interview undertaken.
 >
 > Key Insights:
 >
-> * [todo]
+> * He gave us suggestions to not make our UI scrollable but as a pop up because when he was using it he said he would not know about the other items if he did not scroll. 
+> * He suggested to add a journal function that would go along with the checklist 
+> * To add a summary statistics page for the need to know information
+> * Another insight from Larry was to make the checklist completely customizable to ensure that all trades can use it 
+> * That Field Wire is to expensive to buy, suggesting we keep our pricing modest
 
 .
 
