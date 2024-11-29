@@ -54,19 +54,23 @@ The following are the key results from each demo interview undertaken.
 
 ***
 
+## Other Results
+
 > Drywall Medic - using 3CX and jobber. They are not the best. Did not want to give us feedback on our app.
 
-Finest Finish painting & Drywall - left voicemail
+> Finest Finish painting & Drywall - left voicemail
 
-Saanich Drywall - is willing to have a meeting and give us some feedback. [saanichdrywall@gmail.com](mailto:saanichdrywall@gmail.com) However, didnt sound very interested and just like he wanted to get me off the phone. Update: No email back
+> Saanich Drywall - is willing to have a meeting and give us some feedback. [saanichdrywall@gmail.com](mailto:saanichdrywall@gmail.com) However, didnt sound very interested and just like he wanted to get me off the phone. Update: No email back
 
-RR Roof Rider Ltd. - Voicemail
+> RR Roof Rider Ltd. - Voicemail
 
-Vanderleek Roofing inc. - Not interested too busy.
+> Vanderleek Roofing inc. - Not interested too busy.
 
-Kevin The Roofsmith. - Voicemail
+> Kevin The Roofsmith. - Voicemail
 
-A 1 Exterior Cleaning - Use text, email, and jobber not interested in giving feedback.
+> A 1 Exterior Cleaning - Use text, email, and jobber not interested in giving feedback.
+
+## Email Experiences
 
 20+ emails sent - not one response.
 
@@ -74,10 +78,10 @@ Example of email sent:
 
 Subject: UVIC Student Project
 
-Hello,
-
-We are a team of 4 UVIC software engineering and business students creating an app to solve the communication gap between the job site and the office.  Currently, we are at the stage of having a rough prototype but nothing to sell. Through our app, the project manager sets a daily categorical checklist for each job site ensuring that there are clear expectations for what is needed to be communicated and done for that day. The checklist is filled out at the end of each day by the Foreman so there is a clear understanding for what has been done and what is needed for the next day. This also allows for the project manager to have access to the information from previous days to make accurate informed decisions, decrease costs, and save time. We could really use your help to get some early feedback to know if we are going in the right direction. You would really be helping us out of you could answer a few quick questions or answer a survey and look at what we’ve got so far to tell us how to improve it.
-
-Thank you very much for taking the time to read and respond,
-
-SiteReady
+> Hello,
+>
+> We are a team of 4 UVIC software engineering and business students creating an app to solve the communication gap between the job site and the office.  Currently, we are at the stage of having a rough prototype but nothing to sell. Through our app, the project manager sets a daily categorical checklist for each job site ensuring that there are clear expectations for what is needed to be communicated and done for that day. The checklist is filled out at the end of each day by the Foreman so there is a clear understanding for what has been done and what is needed for the next day. This also allows for the project manager to have access to the information from previous days to make accurate informed decisions, decrease costs, and save time. We could really use your help to get some early feedback to know if we are going in the right direction. You would really be helping us out of you could answer a few quick questions or answer a survey and look at what we’ve got so far to tell us how to improve it.
+>
+> Thank you very much for taking the time to read and respond,
+>
+> SiteReady
