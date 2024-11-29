@@ -47,3 +47,12 @@ Kyle:
 * Implemented Backend and Server Functionality
 * Assisted Integrating Backend and Front End.
 * Milestone 2 MVP Presentation.
+- Milestone 3
+* Major refactoring all across the application
+* Integration of Front end and Back end.
+* Built the Units drop down menu
+* Major debugging across the application
+* Implemented almost full unit testing across backend and Server
+* Assisted in estimation of development costs for dev team.
+* Participated in meetings
+* Milestone 3 MVP Presentation
