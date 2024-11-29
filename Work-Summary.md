@@ -10,6 +10,10 @@ Nolan:
 * Worked on branding and UI design 
 * Did design work on new logo and presentation 
 * Research marketing initiatives 
+- Milestone 3
+* Business canvas model 
+* Customer Interviews
+* Presentation slides
 
 Jackson:
 * Participated in triweekly group meetings
