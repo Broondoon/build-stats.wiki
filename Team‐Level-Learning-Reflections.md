@@ -6,7 +6,11 @@ Over the last three weeks working on Build Stats with my group members has gone 
 
 **M2**
 
-Overall I think we are making some good progress on the MVP but we had some issues of communication that lead us to have some delays on the project. From the communication break down we learnt that we need to more transparent with each other so we all know what's going on with the project at all times. Move forward from this milestone I will try to more clear about what I am doing on the business side with the Kyle and Brendan so they know what is happening and so they know what they should work towards. 
+Overall I think we are making some good progress on the MVP but we had some issues of communication that lead us to have some delays on the project. From the communication break down we learnt that we need to more transparent with each other so we all know what's going on with the project at all times. Move forward from this milestone I will try to more clear about what I am doing on the business side with the Kyle and Brendan so they know what is happening and so they know what they should work towards.
+
+**M3**
+
+For the last milestone I feel as a team we were all on the same page. From working together over the last 3 months on SiteReady we all have came to the same conclusion on what needed to be done for milestone 3 to make the app successful. We refined our business canvas model and the core features of SiteReady to ensure everything is ready to present. I feel that my biggest take away from working on this milestone is that once we got over some hurdles as a team it made us work ten times better together.  
 
 # Jackson Awalt:
 
