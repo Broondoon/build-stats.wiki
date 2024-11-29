@@ -29,6 +29,15 @@ Jackson:
 * Researched marketing initiatives and pricing structures
 * Updated and further developed website
 * Did design work on new logo and presentation
+- Milestone 3
+* Participated in group meetings
+* Created Tagline
+* Created Slides
+* Customer Outreach
+* Worked on website
+* Worked on Business Model Canvas
+* Researched Pricing Structures
+
 
 Brendan:
 * Participated in triweekly group meetings
