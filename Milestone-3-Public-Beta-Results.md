@@ -1,10 +1,10 @@
 ## Overview
 
-In total, we approached X different companies.
+In total, we approached 42 different people.
 
-We sent out Y emails and made Z cold-calls by phone.
+We sent out 20 emails and made 7 cold-calls by phone. The rest were approached directly through personal connection.
 
-Of those, we conducted W interviews.
+Of those, we conducted 2 demo interviews. Many responses validated the app idea but declined for interview.
 
 ## Key Insights and Discoveries
 
