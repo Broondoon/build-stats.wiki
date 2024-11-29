@@ -8,13 +8,11 @@ Of those, we conducted 2 demo interviews. Many responses validated the app idea 
 
 ## Key Insights and Discoveries
 
-* [todo: add more (link to interview(s) where we learned these as well)]
-  * [todo: for every key insight, there should be a 'how does this affect us?' line as well]
 * Subcontracting companies are very social-oriented: communication is often done directly, and serious issues are dealt with by phone calls or in-person meetings.
-  * Converting our comments overlay into a text message-style back-and-forth UI may be useful (although would detract from data gathering)
+  * Converting our comments overlay into a text message-style back-and-forth UI may be useful (although would detract from data gathering).
 * For some companies, using a service like FieldWire is too expensive. To justify paying for and adopting a service, there must be a **_clear direct cost benefit_** for the subcontracting company.
   * To convince company owners and project managers, we need to have prepared a way to convey direct monetary benefit (such as equipment rental cost savings) to the buyer.
-* Foremen already do paperwork every day (safety forms, work orders, [TODO: Nolan could you expand this please?], etc).
+* Foremen already do paperwork every day (safety forms, work orders, etc).
   * This is good for our app; if the foreman is sitting down every day to fill out forms, filling out the app will be a small thing to ask and easier to adopt. To convince foremen, we need to approach them with this in mind.
 
 ## Demo Interview Results
