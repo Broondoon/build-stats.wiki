@@ -6,6 +6,10 @@ At a base level, the architecture for Data Entites is as follows.
 All entities extend the Entity Class.
 Worksite Entities are the top-level data entity in terms of data relationships. They have one-to-many relationships with child Checklist Entities. 
 Checklist Entities are the next level. They represent a checklist in its entirety. It has a one-to-many relationship with child Checklist Day Entities, though it will only ever have one checklist day entity for any given date. 
+Checklist Day Entities are the next level. They represent a specific day of a checklist. From a user display standpoint, they have a unique many-to-many relationship with child item entities but a one-to-many relationship from a data storage standpoint. Items are stored in a map, with categories used as keys for lists of items. A checklist day will only every be truly tied to an Item entity if that item was edited/saved on that day.
+Item Entities are the final level. As mentioned before, they have a many-to-many relationship with Checklist Day entities. An item from chronologically prior checklist days in a checklist will be displayed on subsequent checklist days unless a more recent version of that item is present. 
+Units also exist partially outside this hierarchy. Items have a single Unit parent, but Units are mostly static Entities and simply just connect an ID to a display string. 
+
 
 ## Shared:
 The Shared dependency contains base setups and interfaces for an Entity data object and base extensions for all major data entities, such as Users, Units, Worksites, Checklists and Checklist Days, and Items. This base entity contains the basic properties and methods, such as IDs, names, checksum methods, constructor methods, and JSON formats (Two specific methods are actually provided for JSON formats, one for internal use within the App or Server, and one used when creating JSON strings to send to the App or Server that obscures certain properties). All specific Data Types are designed to extend fully off this Entity Data object, with most constructor or checksum methods simply adding onto the base constructors and methods present on the Entity class, rather than replacing it. As such, all constructor methods will, at some point, call the base constructor for the Entity class. Entities also use factories to parse entities from JSON strings. These factories work in the same way as the Entities described above and are contained in the same class files, though as a different class.
@@ -28,14 +32,25 @@ The Server also has a similar inheritance setup for its API handlers. A base han
 Similar to the Server implementation, most Entities are simply local extensions of the base entities provided by the Shared dependency, though Checklists and Checklist days have some unique logic.
 Like the Server, the Caches are extensions of a CacheService class, which extends the base cache class. However, this setup has functional loading methods that load from the server or from a local file if necessary. Full checking for which is the most up to date version is also performed here.
 
-The main interaction between UI Appside and Backend Appside is the ChangeManager. The ChangeManager acts as a collection of methods for the UI to interact with data appropriately. The Change manager is set as a dependency, and injected into the app wherever neccessary. Its methods can be broken roughly into three separate categories, with a few unique methods.  
-creation
-Creating an new entity is a simple matter. They are created as blank slates, and given a Temp ID (The ID is based of a set of entity specific prefixes set in App_Strings, and the current date and time. They are marked as Temp with an additional prefix.) These entities are stored in the cache, but not on the server. 
-Temp IDS
+The main interaction between UI Appside and Backend Appside is the ChangeManager. The ChangeManager acts as a collection of methods for the UI to interact with data appropriately. The ChangeManager is set as a dependency and injected into the app wherever necessary. Its methods can be broken roughly into four separate categories, with a few unique methods.  
+### Entity Creation.
+Creating a new entity is simple. They are created as blank slates and given a Temp ID (the ID is based on a set of entity-specific prefixes set in App_Strings and the current date and time. They are marked as Temp with an additional prefix.) These entities are stored in the cache but not on the Server yet, and are returned to the Front End.
 
-update
+### Entity Retrieval
+Entity retrieval is a set of specific methods that retrieve data from the caches according to specific requirements, typically all child entities under a parent. The Front End avoids directly interacting with the Caches, so these methods are mostly what would be expected. However, Items and Checklist Days have very unique setups. For Checklist Days, we avoid creating a temporary Checklist day for each day the user navigates to, and instead return to them the closest previous checklist day. In the event this entity is updated, specific logic is run, which is explained in the next section. For Item entities, these are gathered by catagory
 
-delete
+### Entity Update
+To update an Entity, Front End sends the updated Entity (along with a few additional entities or data values) to the Change Manager. 
+This triggers a set of checks to see if the entity should actually be updated. If so, the Entity is then checked for a temporary ID. If so, the following general logic chain ensues. The entity's parent is checked for a temporary ID. If so, that parent Entity is actually updated first, to ensure that the parent entity exists on the Server side. This can potentially chain up from Item all the way to Worksite, with the checklist and checklist day being updated along the way. Once this chain has finished, the entity updates its date-updated parameter, sends the entity to the server, and then updates its temporary ID to its new actual ID on all parent or child entities. It is then stored in the local file system. If the ID is not temporary, it just updates the date Updated parameter, then updates the server and the local file storage. 
+
+CHECKLIST DAY SPECIFIC INFORMATION:
+
+
+ITEM SPECIFIC INFORMATION:
+
+### Entity Deletion
+Entity Deletion is not fully present on the Frontside of the App, but deletion algorithms are implemented on the back side of the App. The entity is passed to the change manager (along with any necessary additional Entities or data values), which is then deleted on the server if it is a nontemporary ID and then removed from local storage, files, and its ID removed from any parent objects. Any child objects of the Entity are also deleted in a cascade chain down. (So deleting a worksite will delete all its checklists, their days, and their items.)
+
 
 navigating through days.
 
