@@ -2,12 +2,16 @@
 At its core, Site-Ready's backend code base is split into three sections: the App-side Backend, the Server-side Backend, and a Shared resource dependency for entities, utilizing inheritance principles to minimize the number of unique properties and code present on specific data entities.
 Additionally, this codebase heavily uses dependency injection on both the app and the Server sides. If a class requires a resource from outside its own file, it is provided via dependency injection, which is set in both the Server and App's initial start-up.
 
-At a base level, the architecture for Data Entites is as follows.
-All entities extend the Entity Class.
+At a base level, the architecture for Data Entites is as follows. All entities extend the Entity Class.
+
 Worksite Entities are the top-level data entity in terms of data relationships. They have one-to-many relationships with child Checklist Entities. 
+
 Checklist Entities are the next level. They represent a checklist in its entirety. It has a one-to-many relationship with child Checklist Day Entities, though it will only ever have one checklist day entity for any given date. 
+
 Checklist Day Entities are the next level. They represent a specific day of a checklist. From a user display standpoint, they have a unique many-to-many relationship with child item entities but a one-to-many relationship from a data storage standpoint. Items are stored in a map, with categories used as keys for lists of items. A checklist day will only every be truly tied to an Item entity if that item was edited/saved on that day.
+
 Item Entities are the final level. As mentioned before, they have a many-to-many relationship with Checklist Day entities. An item from chronologically prior checklist days in a checklist will be displayed on subsequent checklist days unless a more recent version of that item is present. 
+
 Units also exist partially outside this hierarchy. Items have a single Unit parent, but Units are mostly static Entities and simply just connect an ID to a display string. 
 
 
