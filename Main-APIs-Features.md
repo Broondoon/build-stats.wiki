@@ -17,6 +17,7 @@ Site-Ready has the following Main features:
 * Day by Day navigation through a Checklist
 * Day by Day history of items (I.E, Items can change over multiple days, with prior versions remaining unaffected before the change)
 * Data Export of a Worksite.
+
 Site-Ready also has the following background (I.E software features)
 * Server-App autonomous data syncing
 * Offline Data Storage
